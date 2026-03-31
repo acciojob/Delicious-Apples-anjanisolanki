@@ -1,1 +1,45 @@
 /* your code here */
+.product__info {
+    padding: 40px;
+}
+
+.description h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.description ul {
+    font-size: 14px;
+    list-style: disc;
+    margin-left: 20px;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+.description li {
+    margin-bottom: 5px;
+}
+
+.buy--btn {
+    padding: 15px 40px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #fff;
+    background-color: #ff3f40; /* Red color matching the theme */
+    box-shadow: 0 10px 25px rgba(255, 63, 64, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.buy--btn:hover {
+    background-color: #e6393a;
+    transform: translateY(-2px);
+}
+
+.buy--btn:active {
+    transform: translateY(0);
+}
